@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PT. Trans Lampung Utama</title>
+
+  <!-- Tailwind CDN (cepat untuk prototyping) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Favicon / Logo -->
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="antialiased text-gray-800">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 bg-blue-700 text-white shadow z-40">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <img src="assets/logo.png" alt="Logo" class="h-10 w-10 object-contain" />
+        <span class="font-semibold text-lg">PT. Trans Lampung Utama</span>
+      </a>
+
+      <nav class="hidden md:flex gap-6">
+  <a href="#home" class="nav-link">Home</a>
+  <a href="#about" class="nav-link">Tentang</a>
+  <a href="#vision" class="nav-link">Visi & Misi</a>
+  <a href="#team" class="nav-link">Tim</a>
+  <a href="#services" class="nav-link">Layanan</a>
+  <a href="#gallery" class="nav-link">Galeri</a>
+  <a href="#contact" class="nav-link">Kontak</a>
+</nav>
+
+
+      <!-- Mobile toggle -->
+      <button id="navToggle" class="md:hidden p-2 rounded hover:bg-white/10">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+             viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round"
+             stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-blue-700/95">
+      <div class="px-6 pb-4 flex flex-col gap-3">
+        <a href="#home" class="block py-2">Home</a>
+        <a href="#about" class="block py-2">Tentang</a>
+        <a href="#services" class="block py-2">Layanan</a>
+        <a href="#contact" class="block py-2">Kontak</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-20">
+
+    <!-- HERO -->
+    <section id="home" class="relative min-h-[70vh]">
+      <img src="assets/hero.jpg" alt="Hero" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-black/50"></div>
+      <div class="relative z-10 max-w-6xl mx-auto px-6 py-28 text-center text-white">
+        <h1 class="text-3xl md:text-5xl font-bold leading-tight">Transportasi Aman & Nyaman</h1>
+        <p class="mt-4 text-lg md:text-xl max-w-2xl mx-auto">Nikmati perjalanan antar-kota dengan kenyamanan, keselamatan, dan ketepatan waktu.</p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+          <a href="#services" class="px-6 py-3 rounded bg-green-600 hover:bg-green-700 font-semibold">Pesan Tiket</a>
+          <a href="#contact" class="px-6 py-3 rounded border border-white/60 hover:bg-white hover:text-blue-700 transition">Hubungi Kami</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="bg-white py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-2xl md:text-3xl font-bold text-blue-700 text-center">Tentang Kami</h2>
+        <div class="mt-8 md:flex gap-8 items-center">
+          <div class="md:w-1/2">
+            <p class="mb-4">PT. Trans Lampung Utama berdiri untuk menyediakan layanan transportasi antar-kota yang aman, nyaman, dan tepat waktu. Kami berkomitmen pada keselamatan penumpang, perawatan armada, dan pelayanan prima.</p>
+            <ul class="list-disc pl-5 space-y-2">
+              <li>Armada modern & terawat</li>
+              <li>Layanan pemesanan online mudah</li>
+              <li>Customer service 24/7</li>
+            </ul>
+          </div>
+          <div class="md:w-1/2">
+            <img src="assets/struktur.jpg" alt="Struktur Organisasi" class="rounded shadow-md w-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- VISION & MISSION -->
+<section id="vision" class="py-16 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-2xl md:text-3xl font-bold text-blue-700">Visi & Misi</h2>
+    <div class="mt-8 md:flex gap-10 text-left">
+      <div class="md:w-1/2 bg-white p-6 rounded shadow">
+        <h3 class="text-xl font-semibold text-blue-600 mb-3">Visi</h3>
+        <p>Menjadi perusahaan transportasi darat terdepan yang memberikan layanan aman, nyaman, dan terpercaya di seluruh wilayah Lampung dan sekitarnya.</p>
+      </div>
+      <div class="md:w-1/2 bg-white p-6 rounded shadow mt-6 md:mt-0">
+        <h3 class="text-xl font-semibold text-blue-600 mb-3">Misi</h3>
+        <ul class="list-disc list-inside space-y-2">
+          <li>Memberikan pelayanan prima berbasis teknologi.</li>
+          <li>Menjaga keamanan, keselamatan, dan kepuasan pelanggan.</li>
+          <li>Meningkatkan kompetensi sumber daya manusia.</li>
+          <li>Berinovasi untuk keberlanjutan dan ramah lingkungan.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- TEAM PROFILE -->
+<section id="team" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-2xl md:text-3xl font-bold text-blue-700">Tim Kami</h2>
+    <p class="mt-2 text-gray-600 max-w-2xl mx-auto">Tim profesional kami siap memberikan pelayanan terbaik untuk setiap perjalanan Anda.</p>
+
+    <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+      <!-- Anggota 1 -->
+      <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg transition p-6">
+        <h4 class="font-semibold text-blue-700">Husni Tamrin S.E.M.M</h4>
+        <p class="text-gray-500 text-sm">Direktur Utama</p>
+      </div>    
+         <!-- Anggota 2 -->
+      <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg transition p-6">
+        <h4 class="font-semibold text-blue-700">Bima Prasetia</h4>
+        <p class="text-gray-500 text-sm">Staf Operasional</p>
+        </di>
+      </div>
+      <!-- Anggota 3 -->
+      <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg transition p-6">
+        <h4 class="font-semibold text-blue-700">Desty Puspasari, Amd</h4>
+        <p class="text-gray-500 text-sm">Staf Accouting</p>
+      </div>
+      <!-- Anggota 4 -->
+      <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg transition p-6">
+        <h4 class="font-semibold text-blue-700">Apri Alpiansyah, S.E</h4>
+        <p class="text-gray-500 text-sm">Keuangan</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- GALLERY -->
+<section id="gallery" class="py-16 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-2xl md:text-3xl font-bold text-blue-700">Galeri</h2>
+    <p class="mt-2 text-gray-600">Dokumentasi kegiatan, armada, dan pelayanan kami.</p>
+
+    <div class="mt-10 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+      <img src="assets/taxi1.jpg" alt="Armada 1" class="rounded-lg shadow hover:scale-105 transition-transform">
+      <img src="assets/tax2.jpg" alt="Armada 2" class="rounded-lg shadow hover:scale-105 transition-transform">
+      <img src="assets/tax3.jpg" alt="Pelayanan" class="rounded-lg shadow hover:scale-105 transition-transform">
+      <img src="assets/taxi4.jpg" alt="Kegiatan" class="rounded-lg shadow hover:scale-105 transition-transform">
+    </div>
+  </div>
+</section>
+<!-- VIDEO PROMOSI -->
+<section id="promo" class="relative bg-white text-center">
+  <div class="max-w-6xl mx-auto px-6 py-12">
+    <h2 class="text-2xl md:text-3xl font-bold mb-6 text-blue-700">Video Promosi</h2>
+    <div class="relative rounded-lg overflow-hidden shadow-lg">
+      <video autoplay muted loop playsinline class="w-full h-auto object-cover rounded-lg">
+        <source src="assets/promo.mp4" type="video/mp4">
+        Browser Anda tidak mendukung pemutaran video.
+      </video>
+    </div>
+  </div>
+</section>
+    <!-- SERVICES -->
+    <section id="services" class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-2xl md:text-3xl font-bold text-blue-700">Layanan Kami</h2>
+        <p class="mt-3 max-w-2xl mx-auto">Solusi transportasi untuk perorangan maupun korporat dengan harga kompetitif.</p>
+
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="card">
+            <h3 class="font-semibold text-lg text-blue-600">Pemesanan Online</h3>
+            <p class="mt-2">Pesan tiket cepat lewat website, terima konfirmasi via email/WA.</p>
+          </div>
+          <div class="card">
+            <h3 class="font-semibold text-lg text-blue-600">Jadwal & Harga</h3>
+            <p class="mt-2">Info jadwal terupdate dan harga transparan. Pilih rute sesuai kebutuhan.</p>
+          </div>
+          <div class="card">
+            <h3 class="font-semibold text-lg text-blue-600">Layanan Korporat</h3>
+            <p class="mt-2">Layanan charter dan kontrak perusahaan untuk kebutuhan transportasi massal.</p>
+          </div>
+        </div>
+
+        <!-- Sample schedule table -->
+        <div class="mt-10 overflow-x-auto">
+          <table class="min-w-full bg-white rounded shadow">
+            <thead class="bg-blue-50">
+              <tr>
+                <th class="px-4 py-2 text-left">Rute taxi</th>
+                <th class="px-4 py-2 text-left">Jam</th>
+                <th class="px-4 py-2 text-left">Harga</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-t">
+                <td class="px-4 py-2">Bandara Raden Intan II - Seluruh Wilayah Lampung</td>
+                <td class="px-4 py-2">08:00, 17:00</td>
+                <td class="px-4 py-2">Menyesuaikan</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-2xl md:text-3xl font-bold text-blue-700 text-center">Hubungi Kami</h2>
+        <div class="mt-8 md:flex gap-8">
+          <div class="md:w-1/2">
+            <p><strong>Alamat:</strong> Jl. Pahlawan No.10, Bandar Lampung 35111</p>
+            <p class="mt-2"><strong>Telepon / WhatsApp:</strong> <a id="phoneLink" href="tel:+6281299998888" class="text-blue-600">+62 812-9999-8888</a></p>
+            <p class="mt-2"><strong>Email:</strong> <a href="mailto:info@translampung.co.id" class="text-blue-600">info@translampung.co.id</a></p>
+
+            <div class="mt-6">
+              <!-- Google Maps embed (Bandar Lampung) -->
+              <iframe
+                src="https://www.google.com/maps?q=Bandar+Lampung&output=embed"
+                width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+          </div>
+
+          <div class="md:w-1/2">
+            <form id="contactForm" class="space-y-4 bg-gray-50 p-6 rounded shadow">
+              <div>
+                <label class="block text-sm font-medium">Nama</label>
+                <input name="name" type="text" required class="mt-1 block w-full rounded border px-3 py-2" />
+              </div>
+              <div>
+                <label class="block text-sm font-medium">Email</label>
+                <input name="email" type="email" required class="mt-1 block w-full rounded border px-3 py-2" />
+              </div>
+              <div>
+                <label class="block text-sm font-medium">Pesan</label>
+                <textarea name="message" rows="4" required class="mt-1 block w-full rounded border px-3 py-2"></textarea>
+              </div>
+              <div>
+                <button type="submit" class="w-full py-2 rounded bg-blue-700 text-white font-semibold">Kirim Pesan</button>
+              </div>
+              <div id="contactResult" class="text-green-600 font-medium"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating WhatsApp button -->
+  <a id="waBtn" href="https://wa.me/6281299998888?text=Halo%20Trans%20Lampung%20Utama%2C%20saya%20ingin%20bertanya%20..." 
+     target="_blank" rel="noopener" aria-label="Chat WhatsApp"
+     class="fixed right-5 bottom-5 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg z-50">
+    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0012 0C5.37 0 .04 5.4.04 12.06a11.3 11.3 0 001.65 5.7L0 24l6.45-1.69a11.95 11.95 0 005.55 1.35c6.63 0 11.96-5.4 11.96-12.06 0-3.21-1.25-6.22-3.39-8.52zM12 21.67a9.52 9.52 0 01-4.91-1.35l-.35-.21-3.83 1 1.02-3.73-.23-.37A9.44 9.44 0 012.54 12c0-5.15 4.18-9.35 9.33-9.35 2.49 0 4.83.97 6.58 2.73a9.2 9.2 0 012.7 6.62c0 5.15-4.19 9.35-9.35 9.35z"/><path d="M17.06 14.83c-.29-.15-1.7-.84-1.96-.93-.26-.09-.45-.13-.64.13-.2.26-.77.93-.95 1.12-.17.2-.34.22-.63.07-.29-.15-1.22-.45-2.32-1.42-.86-.76-1.44-1.7-1.61-1.99-.17-.29-.02-.45.13-.6.13-.13.29-.34.43-.51.15-.17.2-.29.29-.48.09-.2 0-.37-.02-.52-.02-.15-.64-1.56-.88-2.15-.23-.57-.47-.49-.64-.5l-.55-.01c-.18 0-.47.07-.72.34-.25.27-.96.94-.96 2.28 0 1.33.99 2.61 1.12 2.79.12.17 1.93 2.95 4.68 4.02 3.23 1.24 3.23.83 3.81.78.58-.05 1.88-.77 2.15-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.2-.58-.35z"/></svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="bg-blue-800 text-gray-100 py-6 mt-10">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <p>&copy; <span id="year"></span> PT. Trans Lampung Utama. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

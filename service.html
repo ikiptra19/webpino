@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Layanan - PT. Trans Lampung Utama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><img src="assets/logo.png" alt="Logo" class="logo"></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">Tentang</a>
+        <a href="services.html" class="active">Layanan</a>
+        <a href="contact.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Layanan Kami</h1>
+
+    <section id="pemesanan">
+      <h2>Pemesanan Tiket</h2>
+      <form id="bookingForm" class="form-grid">
+        <label>Nama <input type="text" name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Rute
+          <select name="route" required>
+            <option value="">Pilih Rute</option>
+            <option>Lampung - Jakarta</option>
+            <option>Lampung - Bandar Lampung</option>
+          </select>
+        </label>
+        <label>Tanggal <input type="date" name="date" required></label>
+        <label>Jumlah Penumpang <input type="number" name="qty" min="1" value="1"></label>
+        <button type="submit" class="btn btn-primary">Pesan</button>
+      </form>
+      <div id="bookingResult" class="notice"></div>
+    </section>
+
+    <section id="jadwal">
+      <h2>Jadwal & Harga</h2>
+      <table class="table">
+        <thead>
+          <tr><th>Rute</th><th>Jam</th><th>Harga</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Lampung - Jakarta</td><td>08:00, 14:00</td><td>Rp 150.000</td></tr>
+          <tr><td>Lampung - Bandar Lampung</td><td>07:00, 16:00</td><td>Rp 50.000</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year3"></span> PT. Trans Lampung Utama</small>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

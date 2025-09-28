@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kontak - PT. Trans Lampung Utama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><img src="assets/logo.png" alt="Logo" class="logo"></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">Tentang</a>
+        <a href="services.html">Layanan</a>
+        <a href="contact.html" class="active">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Kontak Kami</h1>
+    <p>Email: <a href="mailto:info@translampung.co.id">info@translampung.co.id</a></p>
+    <p>Telepon: <a href="tel:+628123456789">+62 812-3456-789</a></p>
+    <p>Alamat: Jl. Contoh No.1, Bandar Lampung</p>
+
+    <h2>Formulir Kontak</h2>
+    <form id="contactForm" class="form-grid">
+      <label>Nama <input type="text" name="name" required></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Pesan <textarea name="message" required></textarea></label>
+      <button type="submit" class="btn btn-primary">Kirim</button>
+    </form>
+    <div id="contactResult" class="notice"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year4"></span> PT. Trans Lampung Utama</small>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
